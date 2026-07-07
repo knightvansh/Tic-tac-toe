@@ -4,7 +4,7 @@ A modern and responsive Tic Tac Toe game built using React and Vite. The applica
 
 ## 🚀 Live Demo
 
-https://YOUR-VERCEL-LINK.vercel.app
+ https://tic-tac-toe-six-iota-63.vercel.app
 
 ## 📂 GitHub Repository
 
